@@ -1,0 +1,5 @@
+openverse_id: b10e8bcb-6e2b-4664-bc41-73723280b5ea
+title: Xbox One S gamepad
+creator: Arefin Bashar
+license: cc0 1.0
+source: https://www.flickr.com/photos/77639622@N02/25601778047
