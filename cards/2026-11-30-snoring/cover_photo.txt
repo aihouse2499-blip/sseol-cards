@@ -1,0 +1,5 @@
+openverse_id: 33a9db53-a013-48e9-b0ab-03a192d4e923
+title: Bedroom Bed
+creator: Jay Mantri
+license: cc0 1.0
+source: https://stocksnap.io/photo/bedroom-bed-12B5400E80

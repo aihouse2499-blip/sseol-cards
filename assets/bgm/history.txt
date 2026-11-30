@@ -27,3 +27,4 @@ lofi_organ.mp3
 jazz_piano.mp3
 acoustic_upbeat.mp3
 good_vibe.mp3
+happy_taps.mp3
