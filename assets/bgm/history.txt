@@ -30,3 +30,7 @@ good_vibe.mp3
 happy_taps.mp3
 piano_suspense.mp3
 happy_strings.mp3
+sims_beat.mp3
+acoustic_upbeat.mp3
+good_vibe.mp3
+happy_taps.mp3
