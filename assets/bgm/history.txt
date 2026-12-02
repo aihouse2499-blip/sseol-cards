@@ -36,3 +36,5 @@ good_vibe.mp3
 happy_taps.mp3
 cute_loop.mp3
 acoustic_orchestra.mp3
+lofi_loafy.mp3
+lofi_melody.mp3
