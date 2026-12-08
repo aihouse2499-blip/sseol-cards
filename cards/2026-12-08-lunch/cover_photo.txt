@@ -1,0 +1,5 @@
+openverse_id: 10f71ec9-26c5-4756-99c1-42ed32e76056
+title: A Japanese meal including beef teppanyaki, maki rolls, and sushi served with ginger and wasabi paste, along with miso soup with tofu, at Izakaya Restaurant in Dhaka, Bangladesh.
+creator: Mehraz Morshed
+license: cc0 1.0
+source: https://wordpress.org/photos/photo/418690f405/
