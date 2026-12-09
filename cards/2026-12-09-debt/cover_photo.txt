@@ -1,0 +1,5 @@
+openverse_id: caf33f1d-06fd-490e-b837-2834e2bea61e
+title: Calculator
+creator: motazabdelazeem صور من الوطن
+license: pdm 1.0
+source: https://www.flickr.com/photos/91352576@N06/24217746621
