@@ -1,0 +1,5 @@
+openverse_id: f8400975-8a14-4c91-9d82-0bac596e3b16
+title: Buildings Lights
+creator: Dmitry Ratushny
+license: cc0 1.0
+source: https://stocksnap.io/photo/buildings-lights-F1NE3A6KUQ
