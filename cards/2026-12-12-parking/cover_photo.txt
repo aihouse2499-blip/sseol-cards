@@ -1,0 +1,5 @@
+openverse_id: aa4948da-352f-4660-a39c-0b613d72d931
+title: Euromoda Parking Garage - Neuss
+creator: Der-Dirk
+license: cc0 1.0
+source: https://www.flickr.com/photos/53597645@N00/26277890976
