@@ -1,0 +1,5 @@
+openverse_id: dfe4d103-3d38-41f7-b772-ed528d284631
+title: Close-up industrial coffee machine
+creator: None
+license: cc0 1.0
+source: https://www.rawpixel.com/image/3283560/free-photo-image-restaurant-espresso-cafe
