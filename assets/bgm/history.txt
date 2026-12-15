@@ -84,3 +84,4 @@ jazz_piano.mp3
 sims_beat.mp3
 lofi_loafy.mp3
 lofi_melody.mp3
+good_vibe.mp3

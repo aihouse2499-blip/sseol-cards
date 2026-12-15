@@ -1,0 +1,5 @@
+openverse_id: 34c2fc07-c3cf-472b-b026-74ab698373dd
+title: Outdoor fire pit with burning logs surrounded by camping chairs on a grassy lawn.
+creator: Joel Peralta
+license: cc0 1.0
+source: https://wordpress.org/photos/photo/1336a5acc8/
