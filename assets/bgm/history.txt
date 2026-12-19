@@ -96,3 +96,4 @@ happy_taps.mp3
 happy_strings.mp3
 lofi_loafy.mp3
 lofi_melody.mp3
+sims_beat.mp3
