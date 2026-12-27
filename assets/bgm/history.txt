@@ -129,3 +129,5 @@ sims_beat.mp3
 good_vibe.mp3
 happy_taps.mp3
 happy_strings.mp3
+piano_suspense.mp3
+jazz_piano.mp3
