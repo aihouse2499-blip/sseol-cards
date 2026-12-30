@@ -1,0 +1,5 @@
+openverse_id: 5798eb79-75d5-4ae5-89dc-296c77a679df
+title: Empty wallet
+creator: None
+license: cc0 1.0
+source: https://www.rawpixel.com/image/5920849/empty-wallet-free-public-domain-cc0-image
