@@ -1,0 +1,5 @@
+openverse_id: db6ef94d-ca41-422d-8fb4-952fc3cdd312
+title: Left luggage airport
+creator: None
+license: cc0 1.0
+source: https://www.rawpixel.com/image/6041895/photo-image-public-domain-business-interior
